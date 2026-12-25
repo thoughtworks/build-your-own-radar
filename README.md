@@ -75,7 +75,7 @@ If you do not want to host the CSV file publicly, you can follow [these steps](#
 
 ### Using JSON data
 
-Another other way to provide your data is using a JSON array.
+Another way to provide your data is using a JSON array.
 You can enter a publicly accessible URL (not behind any authentication) of a JSON file into the input field on the first page.
 For example, a [raw URL](https://raw.githubusercontent.com/thoughtworks/build-your-own-radar/master/spec/end_to_end_tests/resources/data.json) for a JSON file hosted publicly on GitHub can be used.
 The format of the JSON is an array of objects with the the fields: `name`, `ring`, `quadrant`, `isNew`, and `description`.
